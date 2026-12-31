@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #06121f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+#stage { width: min(1280px, 100vw); }
+#rink {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 1px rgba(140, 200, 255, .25);
+  cursor: crosshair;
+  user-select: none;
+  touch-action: none;
+}
+#hint {
+  color: #9fc6e8;
+  text-align: center;
+  font-size: 14px;
+  padding: 10px 8px 4px;
+  letter-spacing: .02em;
+}
